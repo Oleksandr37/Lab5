@@ -1,0 +1,100 @@
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio cache/options
+.vs/
+.vscode/
+
+# Visual Studio Code
+*.code-workspace
+
+# Rider
+.idea/
+*.sln.iml
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Test Results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.trx
+*.coverage
+*.coveragexml
+
+# Screenshots from tests
+Screenshots/
+*.png
+*.jpg
+*.jpeg
+
+# NuGet
+*.nupkg
+*.nuspec
+*.snupkg
+
+# NuGet Package Manager
+.nuget/
+
+# dotnet
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Code coverage
+OpenCover/
+CodeCoverage/
+coverage.opencover.xml
+
+# Environment files
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# IDE
+.classpath
+.c9/
+*.launch
+.metadata
+.settings/
+*.sublime-workspace
+
+# Log files
+*.log
+
+# Misc
+*.cer
+*.crt
+*.pfx
+*.p7b
+
+# Project specific
+TestResults/
+Report/
